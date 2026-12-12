@@ -80,7 +80,6 @@ Everything profiled for TUI Group is published on APIs.io rather than in this re
 - [TUI Group Apo API](https://apis.io/apis/tui-group/tui-group-apo-api/) — The apo API from TUI Group — 2 operation(s) for apo.
 - [TUI Group Auth API](https://apis.io/apis/tui-group/tui-group-auth-api/) — The Auth API from TUI Group — 2 operation(s) for auth.
 - [TUI Group Availability API](https://apis.io/apis/tui-group/tui-group-availability-api/) — The availability API from TUI Group — 6 operation(s) for availability.
-- [TUI Group Baggage API](https://apis.io/apis/tui-group/tui-group-baggage-api/) — The baggage API from TUI Group — 6 operation(s) for baggage.
 - [TUI Group Bag Tag API](https://apis.io/apis/tui-group/tui-group-bagtag-api/) — The bagTag API from TUI Group — 1 operation(s) for bagtag.
 - [TUI Group Boarding API](https://apis.io/apis/tui-group/tui-group-boarding-api/) — The boarding API from TUI Group — 5 operation(s) for boarding.
 - [TUI Group Boarding Devices API](https://apis.io/apis/tui-group/tui-group-boardingdevices-api/) — The boardingDevices API from TUI Group — 1 operation(s) for boardingdevices.
@@ -92,13 +91,11 @@ Everything profiled for TUI Group is published on APIs.io rather than in this re
 - [TUI Group Booking/history API](https://apis.io/apis/tui-group/tui-group-booking-history-api/) — The booking/history API from TUI Group — 9 operation(s) for booking/history.
 - [TUI Group Booking/journeys API](https://apis.io/apis/tui-group/tui-group-booking-journeys-api/) — The booking/journeys API from TUI Group — 18 operation(s) for booking/journeys.
 - [TUI Group Booking/passengers API](https://apis.io/apis/tui-group/tui-group-booking-passengers-api/) — The booking/passengers API from TUI Group — 50 operation(s) for booking/passengers.
-- [TUI Group Booking/payments API](https://apis.io/apis/tui-group/tui-group-booking-payments-api/) — The booking/payments API from TUI Group — 62 operation(s) for booking/payments.
 - [TUI Group Booking/retrieve API](https://apis.io/apis/tui-group/tui-group-booking-retrieve-api/) — The booking/retrieve API from TUI Group — 5 operation(s) for booking/retrieve.
 - [TUI Group Booking/seatmaps API](https://apis.io/apis/tui-group/tui-group-booking-seatmaps-api/) — The booking/seatmaps API from TUI Group — 3 operation(s) for booking/seatmaps.
 - [TUI Group Booking/seats API](https://apis.io/apis/tui-group/tui-group-booking-seats-api/) — The booking/seats API from TUI Group — 8 operation(s) for booking/seats.
 - [TUI Group Booking/segments API](https://apis.io/apis/tui-group/tui-group-booking-segments-api/) — The booking/segments API from TUI Group — 7 operation(s) for booking/segments.
 - [TUI Group Booking/ssrs API](https://apis.io/apis/tui-group/tui-group-booking-ssrs-api/) — The booking/ssrs API from TUI Group — 12 operation(s) for booking/ssrs.
-- [TUI Group Bookings API](https://apis.io/apis/tui-group/tui-group-bookings-api/) — The Bookings API from TUI Group — 71 operation(s) for bookings.
 - [TUI Group Bundles API](https://apis.io/apis/tui-group/tui-group-bundles-api/) — The bundles API from TUI Group — 3 operation(s) for bundles.
 - [TUI Group Check In Handler API](https://apis.io/apis/tui-group/tui-group-checkinhandler-api/) — The CheckInHandler API from TUI Group — 2 operation(s) for checkinhandler.
 - [TUI Group Collection API](https://apis.io/apis/tui-group/tui-group-collection-api/) — The collection API from TUI Group — 3 operation(s) for collection.
@@ -120,14 +117,11 @@ Everything profiled for TUI Group is published on APIs.io rather than in this re
 - [TUI Group Equipment API](https://apis.io/apis/tui-group/tui-group-equipment-api/) — The equipment API from TUI Group — 2 operation(s) for equipment.
 - [TUI Group Flights API](https://apis.io/apis/tui-group/tui-group-flights-api/) — The Flights API from TUI Group — 1 operation(s) for flights.
 - [TUI Group G7 content API](https://apis.io/apis/tui-group/tui-group-g7-content-api/) — The G7 content API from TUI Group — 1 operation(s) for g7 content.
-- [TUI Group Graph API](https://apis.io/apis/tui-group/tui-group-graph-api/) — The graph API from TUI Group — 3 operation(s) for graph.
-- [TUI Group Health API](https://apis.io/apis/tui-group/tui-group-health-api/) — The health API from TUI Group — 3 operation(s) for health.
 - [TUI Group HolidayOffersController USL API](https://apis.io/apis/tui-group/tui-group-holidayofferscontroller-usl-api-api/) — The HolidayOffersController USL API API from TUI Group — 1 operation(s) for holidayofferscontroller usl api.
 - [TUI Group Hotel Availability API](https://apis.io/apis/tui-group/tui-group-hotel-availability-api/) — Operations around hotel availability details
 - [TUI Group Hotel Inventory API](https://apis.io/apis/tui-group/tui-group-hotel-inventory-api/) — Operations to manage hotel inventory related information
 - [TUI Group Inventory API](https://apis.io/apis/tui-group/tui-group-inventory-api/) — The inventory API from TUI Group — 7 operation(s) for inventory.
 - [TUI Group Legs API](https://apis.io/apis/tui-group/tui-group-legs-api/) — The legs API from TUI Group — 4 operation(s) for legs.
-- [TUI Group Live Search Packages (Beta) API](https://apis.io/apis/tui-group/tui-group-live-search-packages-beta-api/) — The Live Search Packages (Beta) API from TUI Group — 5 operation(s) for live search packages (beta).
 - [TUI Group Logs API](https://apis.io/apis/tui-group/tui-group-logs-api/) — The logs API from TUI Group — 2 operation(s) for logs.
 - [TUI Group Manifest API](https://apis.io/apis/tui-group/tui-group-manifest-api/) — The manifest API from TUI Group — 11 operation(s) for manifest.
 - [TUI Group Messages API](https://apis.io/apis/tui-group/tui-group-messages-api/) — The messages API from TUI Group — 5 operation(s) for messages.
@@ -163,12 +157,10 @@ Everything profiled for TUI Group is published on APIs.io rather than in this re
 - [TUI Group Seats API](https://apis.io/apis/tui-group/tui-group-seats-api/) — The seats API from TUI Group — 3 operation(s) for seats.
 - [TUI Group Segments API](https://apis.io/apis/tui-group/tui-group-segments-api/) — The segments API from TUI Group — 1 operation(s) for segments.
 - [TUI Group Service List API](https://apis.io/apis/tui-group/tui-group-servicelist-api/) — The ServiceList API from TUI Group — 4 operation(s) for servicelist.
-- [TUI Group Settings API](https://apis.io/apis/tui-group/tui-group-settings-api/) — The settings API from TUI Group — 37 operation(s) for settings.
 - [TUI Group Soap API](https://apis.io/apis/tui-group/tui-group-soap-api/) — The Soap API from TUI Group — 1 operation(s) for soap.
 - [TUI Group Ssrs API](https://apis.io/apis/tui-group/tui-group-ssrs-api/) — The ssrs API from TUI Group — 1 operation(s) for ssrs.
 - [TUI Group Supply API](https://apis.io/apis/tui-group/tui-group-supply-api/) — The Supply API from TUI Group — 1 operation(s) for supply.
 - [TUI Group Timestamp API](https://apis.io/apis/tui-group/tui-group-timestamp-api/) — The timestamp API from TUI Group — 2 operation(s) for timestamp.
-- [TUI Group Token API](https://apis.io/apis/tui-group/tui-group-token-api/) — The token API from TUI Group — 13 operation(s) for token.
 - [TUI Group Travel Message API](https://apis.io/apis/tui-group/tui-group-travelmessage-api/) — The TravelMessage API from TUI Group — 10 operation(s) for travelmessage.
 - [TUI Group Trip API](https://apis.io/apis/tui-group/tui-group-trip-api/) — The trip API from TUI Group — 38 operation(s) for trip.
 - [TUI Group Unique offer USL API](https://apis.io/apis/tui-group/tui-group-unique-offer-usl-api-api/) — The Unique offer USL API API from TUI Group — 1 operation(s) for unique offer usl api.
@@ -179,18 +171,32 @@ Everything profiled for TUI Group is published on APIs.io rather than in this re
 - [TUI Group Voucher Issuance API](https://apis.io/apis/tui-group/tui-group-voucherissuance-api/) — The voucherIssuance API from TUI Group — 3 operation(s) for voucherissuance.
 - [TUI Group Vouchers API](https://apis.io/apis/tui-group/tui-group-vouchers-api/) — The vouchers API from TUI Group — 11 operation(s) for vouchers.
 - [TUI Group Watch List API](https://apis.io/apis/tui-group/tui-group-watchlist-api/) — The watchList API from TUI Group — 4 operation(s) for watchlist.
-- [TUI Group Air Shopping API](https://apis.io/apis/tui-group/tui-group-air-shopping-api/) — The Air Shopping API from TUI Group — 2 operation(s) for air shopping.
-- [TUI Group Check In API](https://apis.io/apis/tui-group/tui-group-check-in-api/) — The Check In API from TUI Group — 4 operation(s) for check in.
-- [TUI Group E Tickets API](https://apis.io/apis/tui-group/tui-group-e-tickets-api/) — The E Tickets API from TUI Group — 4 operation(s) for e tickets.
-- [TUI Group Fare Rules API](https://apis.io/apis/tui-group/tui-group-fare-rules-api/) — The Fare Rules API from TUI Group — 2 operation(s) for fare rules.
-- [TUI Group Graph QL API](https://apis.io/apis/tui-group/tui-group-graph-ql-api/) — The Graph QL API from TUI Group — 1 operation(s) for graph ql.
-- [TUI Group Order Change API](https://apis.io/apis/tui-group/tui-group-order-change-api/) — The Order Change API from TUI Group — 2 operation(s) for order change.
-- [TUI Group Organization Groups API](https://apis.io/apis/tui-group/tui-group-organization-groups-api/) — The Organization Groups API from TUI Group — 3 operation(s) for organization groups.
-- [TUI Group Seat Maps API](https://apis.io/apis/tui-group/tui-group-seat-maps-api/) — The Seat Maps API from TUI Group — 2 operation(s) for seat maps.
+- [TUI Group Air Shopping API](https://apis.io/apis/tui-group/tui-group-air-shopping-api/) — The Air Shopping API from TUI Group, for air shopping.
+- [TUI Group Baggage API](https://apis.io/apis/tui-group/tui-group-baggage-api/) — The baggage API from TUI Group, for baggage.
+- [TUI Group Booking/payments API](https://apis.io/apis/tui-group/tui-group-booking-payments-api/) — The booking/payments API from TUI Group, for booking/payments.
+- [TUI Group Bookings API](https://apis.io/apis/tui-group/tui-group-bookings-api/) — The Bookings API from TUI Group, for bookings.
+- [TUI Group Check In API](https://apis.io/apis/tui-group/tui-group-check-in-api/) — The Check In API from TUI Group, for check in.
+- [TUI Group E Tickets API](https://apis.io/apis/tui-group/tui-group-e-tickets-api/) — The E Tickets API from TUI Group, for e tickets.
+- [TUI Group Fare Rules API](https://apis.io/apis/tui-group/tui-group-fare-rules-api/) — The Fare Rules API from TUI Group, for fare rules.
+- [TUI Group Graph API](https://apis.io/apis/tui-group/tui-group-graph-api/) — The Graph API from TUI Group, for graph.
+- [TUI Group Graph QL API](https://apis.io/apis/tui-group/tui-group-graph-ql-api/) — The Graph QL API from TUI Group, for graph ql.
+- [TUI Group Health API](https://apis.io/apis/tui-group/tui-group-health-api/) — The Health API from TUI Group, for health.
+- [TUI Group Live Search Packages (Beta) API](https://apis.io/apis/tui-group/tui-group-live-search-packages-beta-api/) — The Live Search Packages (Beta) API from TUI Group, for live search packages (beta).
+- [TUI Group Order Change API](https://apis.io/apis/tui-group/tui-group-order-change-api/) — The Order Change API from TUI Group, for order change.
+- [TUI Group Organization Groups API](https://apis.io/apis/tui-group/tui-group-organization-groups-api/) — The Organization Groups API from TUI Group, for organization groups.
+- [TUI Group Seat Maps API](https://apis.io/apis/tui-group/tui-group-seat-maps-api/) — The Seat Maps API from TUI Group, for seat maps.
+- [TUI Group Settings API](https://apis.io/apis/tui-group/tui-group-settings-api/) — The Settings API from TUI Group, for settings.
+- [TUI Group Token API](https://apis.io/apis/tui-group/tui-group-token-api/) — The Token API from TUI Group, for token.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Tui Group Webhooks](https://apis.io/asyncapis/tui-group/tui-group-webhooks/)
 
 #### MCP servers (1)
 
@@ -202,7 +208,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Tui Group Agentic Access](https://apis.io/agentic-access/tui-group/tui-group-agentic-access/)
+- [TUI Group Agentic Access](https://apis.io/agentic-access/tui-group/tui-group-agentic-access/)
+
+#### JSON Schema (174)
+
+The data models the API reads and writes.
+
+- [AccommodationResponseModel](https://apis.io/schemas/tui-group/tui-group-accommodation-response-model/)
+- [AccountExpirationUpdateRequest](https://apis.io/schemas/tui-group/tui-group-account-expiration-update-request/)
+- [AccountForgotPasswordRequest](https://apis.io/schemas/tui-group/tui-group-account-forgot-password-request/)
+- [AccountPasswordChallengeRequest](https://apis.io/schemas/tui-group/tui-group-account-password-challenge-request/)
+- [AccountPasswordChallengeResetRequest](https://apis.io/schemas/tui-group/tui-group-account-password-challenge-reset-request/)
+- [AccountPasswordChallengeVerifyRequest](https://apis.io/schemas/tui-group/tui-group-account-password-challenge-verify-request/)
+- [AdHocMoveJourneyRequest](https://apis.io/schemas/tui-group/tui-group-ad-hoc-move-journey-request/)
+- [AddBaggageRequest](https://apis.io/schemas/tui-group/tui-group-add-baggage-request/)
+- [AddNewsRequest](https://apis.io/schemas/tui-group/tui-group-add-news-request/)
+- [ApiFlightsOnly](https://apis.io/schemas/tui-group/tui-group-api-flights-only/)
+- [ApiPackages](https://apis.io/schemas/tui-group/tui-group-api-packages/)
+- [ApisQueueRequest](https://apis.io/schemas/tui-group/tui-group-apis-queue-request/)
+- [ApplyOrganizationCreditRequest](https://apis.io/schemas/tui-group/tui-group-apply-organization-credit-request/)
+- [AssignTailNumberRequest](https://apis.io/schemas/tui-group/tui-group-assign-tail-number-request/)
+- [AutoAssignRequest](https://apis.io/schemas/tui-group/tui-group-auto-assign-request/)
+- [AutoAssignRequestv2](https://apis.io/schemas/tui-group/tui-group-auto-assign-requestv2/)
+- [AutoAssignSeatFeeQuoteRequest](https://apis.io/schemas/tui-group/tui-group-auto-assign-seat-fee-quote-request/)
+- [AvailabilityRequestv3](https://apis.io/schemas/tui-group/tui-group-availability-requestv3/)
+- [AvailabilitySimpleRequestv2](https://apis.io/schemas/tui-group/tui-group-availability-simple-requestv2/)
+- [AvailabilityWithSsrRequest](https://apis.io/schemas/tui-group/tui-group-availability-with-ssr-request/)
+- [AvailabilityWrapper](https://apis.io/schemas/tui-group/tui-group-availability-wrapper/)
+- [BagTagPrintHistoryRequest](https://apis.io/schemas/tui-group/tui-group-bag-tag-print-history-request/)
+- [BaggageAddRequestV3](https://apis.io/schemas/tui-group/tui-group-baggage-add-request-v3/)
+- [BoardPassengerBaseRequest](https://apis.io/schemas/tui-group/tui-group-board-passenger-base-request/)
+- [BoardingPassFilterRequest](https://apis.io/schemas/tui-group/tui-group-boarding-pass-filter-request/)
+- …and 149 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tui Group Context](https://apis.io/jsonld/tui-group/tui-group-context/)
 
 #### Collections (20)
 
@@ -233,53 +276,59 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Tui Group Tui B2Bota G7 Travelmessage Overlay](https://apis.io/overlays/tui-group/tui-group-tui-b2bota-g7-travelmessage-overlay/)
-- [Tui Group Tui Checkinhandler Service Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-checkinhandler-service-api-overlay/)
-- [Tui Group Tui Cruise Booking Apis Overlay](https://apis.io/overlays/tui-group/tui-group-tui-cruise-booking-apis-overlay/)
-- [Tui Group Tui Cruise Cabin Availability Overlay](https://apis.io/overlays/tui-group/tui-group-tui-cruise-cabin-availability-overlay/)
-- [Tui Group Tui Cruise Price And Availability Overlay](https://apis.io/overlays/tui-group/tui-group-tui-cruise-price-and-availability-overlay/)
-- [Tui Group Tui Flight Availability Search Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-flight-availability-search-api-overlay/)
-- [Tui Group Tui Flight Ndc Gateway Overlay](https://apis.io/overlays/tui-group/tui-group-tui-flight-ndc-gateway-overlay/)
-- [Tui Group Tui Flight Ota Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-flight-ota-api-overlay/)
-- [Tui Group Tui Holiday Offers Controller Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-holiday-offers-controller-api-overlay/)
-- [Tui Group Tui Meta Partner Package Live Search Overlay](https://apis.io/overlays/tui-group/tui-group-tui-meta-partner-package-live-search-overlay/)
-- [Tui Group Tui Meta Partner Packages Flights Overlay](https://apis.io/overlays/tui-group/tui-group-tui-meta-partner-packages-flights-overlay/)
-- [Tui Group Tui Meta Search Generic Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-meta-search-generic-api-overlay/)
-- [Tui Group Tui Newskies Digital Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-newskies-digital-api-overlay/)
-- [Tui Group Tui Newskies Gonow Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-newskies-gonow-api-overlay/)
-- [Tui Group Tui Newskies Payment Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-newskies-payment-api-overlay/)
-- [Tui Group Tui Newskies Pricefile Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-newskies-pricefile-api-overlay/)
-- [Tui Group Tui Ota Content Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-ota-content-api-overlay/)
-- [Tui Group Tui Partner Content Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-partner-content-api-overlay/)
-- [Tui Group Tui Search Walldy Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-search-walldy-api-overlay/)
-- [Tui Group Tui Ship Content Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-ship-content-api-overlay/)
-- [Tui Group Tui Supply Overlay](https://apis.io/overlays/tui-group/tui-group-tui-supply-overlay/)
+- [TUI Group Tui B2Bota G7 Travelmessage Overlay](https://apis.io/overlays/tui-group/tui-group-tui-b2bota-g7-travelmessage-overlay/)
+- [TUI Group Tui Checkinhandler Service Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-checkinhandler-service-api-overlay/)
+- [TUI Group Tui Cruise Booking Apis Overlay](https://apis.io/overlays/tui-group/tui-group-tui-cruise-booking-apis-overlay/)
+- [TUI Group Tui Cruise Cabin Availability Overlay](https://apis.io/overlays/tui-group/tui-group-tui-cruise-cabin-availability-overlay/)
+- [TUI Group Tui Cruise Price And Availability Overlay](https://apis.io/overlays/tui-group/tui-group-tui-cruise-price-and-availability-overlay/)
+- [TUI Group Tui Flight Availability Search Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-flight-availability-search-api-overlay/)
+- [TUI Group Tui Flight Ndc Gateway Overlay](https://apis.io/overlays/tui-group/tui-group-tui-flight-ndc-gateway-overlay/)
+- [TUI Group Tui Flight Ota Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-flight-ota-api-overlay/)
+- [TUI Group Tui Holiday Offers Controller Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-holiday-offers-controller-api-overlay/)
+- [TUI Group Tui Meta Partner Package Live Search Overlay](https://apis.io/overlays/tui-group/tui-group-tui-meta-partner-package-live-search-overlay/)
+- [TUI Group Tui Meta Partner Packages Flights Overlay](https://apis.io/overlays/tui-group/tui-group-tui-meta-partner-packages-flights-overlay/)
+- [TUI Group Tui Meta Search Generic Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-meta-search-generic-api-overlay/)
+- [TUI Group Tui Newskies Digital Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-newskies-digital-api-overlay/)
+- [TUI Group Tui Newskies Gonow Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-newskies-gonow-api-overlay/)
+- [TUI Group Tui Newskies Payment Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-newskies-payment-api-overlay/)
+- [TUI Group Tui Newskies Pricefile Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-newskies-pricefile-api-overlay/)
+- [TUI Group Tui Ota Content Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-ota-content-api-overlay/)
+- [TUI Group Tui Partner Content Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-partner-content-api-overlay/)
+- [TUI Group Tui Search Walldy Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-search-walldy-api-overlay/)
+- [TUI Group Tui Ship Content Api Overlay](https://apis.io/overlays/tui-group/tui-group-tui-ship-content-api-overlay/)
+- [TUI Group Tui Supply Overlay](https://apis.io/overlays/tui-group/tui-group-tui-supply-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TUI Group API Rules](https://apis.io/rules/tui-group/tui-group-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Tui Group Authentication](https://apis.io/security/tui-group/tui-group-authentication/)
-- [Tui Group Domain Security](https://apis.io/security/tui-group/tui-group-domain-security/)
-- [Tui Group Vulnerability Disclosure](https://apis.io/security/tui-group/tui-group-vulnerability-disclosure/)
+- [TUI Group Authentication](https://apis.io/security/tui-group/tui-group-authentication/)
+- [TUI Group Domain Security](https://apis.io/security/tui-group/tui-group-domain-security/)
+- [TUI Group Vulnerability Disclosure](https://apis.io/security/tui-group/tui-group-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Tui Group Scopes](https://apis.io/scopes/tui-group/tui-group-scopes/)
+- [TUI Group Scopes](https://apis.io/scopes/tui-group/tui-group-scopes/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Tui Group Rate Limits](https://apis.io/rate-limits/tui-group/tui-group-rate-limits/)
+- [TUI Group Rate Limits](https://apis.io/rate-limits/tui-group/tui-group-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.tuigroup.com/en)
+- [Website](https://www.tuigroup.com)
 - [Documentation](https://developer.tui/docs/overview)
 - [Getting started](https://developer.tui/docs/getting-started)
 - [API reference](https://developer.tui/api-catalog)
@@ -293,18 +342,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.0** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.6 |
-| Contract quality | 49.5 |
-| Contract governance | 18.2 |
-| Operational transparency | 60.5 |
+| Discoverability | 85.7 |
+| Contract quality | 54.2 |
+| Contract governance | 31.8 |
+| Operational transparency | 57.1 |
 | Developer ergonomics | 70.8 |
-| Access clarity | 27.6 |
+| Access clarity | 26.6 |
 
-**Agent readiness 39.6** — agent-ready (gated down from agent-native)
+**Agent readiness 38.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -329,6 +378,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
